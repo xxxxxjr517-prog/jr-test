@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CP名生成器</title>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+    <div class="container">
+        <h1>💖 CP名生成器 💖</h1>
+        <div class="input-group">
+            <input type="text" id="name1" placeholder="输入名字 A" maxlength="10">
+            <span class="plus-sign">+</span>
+            <input type="text" id="name2" placeholder="输入名字 B" maxlength="10">
+        </div>
+        
+        <button onclick="generateCPNames()">生成 CP 名</button>
+        
+        <div id="results">
+            <h2>💡 生成结果 (按流行度排序)</h2>
+            <ul id="cp-name-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>

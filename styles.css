@@ -1,0 +1,102 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #ff69b4; /* 粉色标题 */
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 2px solid #ff69b4;
+    border-radius: 8px;
+    font-size: 16px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.plus-sign {
+    font-size: 24px;
+    color: #333;
+    font-weight: bold;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e65a9e;
+}
+
+#results {
+    margin-top: 40px;
+    text-align: left;
+}
+
+#results h2 {
+    color: #4a4a4a;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+#cp-name-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#cp-name-list li {
+    background: #fff0f5; /* 淡粉色背景 */
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #ff69b4;
+}
+
+.rank {
+    font-weight: bold;
+    color: #ff69b4;
+    margin-right: 10px;
+}
+
+.popularity {
+    font-style: italic;
+    color: #888;
+    font-size: 0.9em;
+}
